@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "59db62b27015032c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e78452fdc55dc271",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c2dacfc4f0e470f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b26017730a34269f",
+    "type": "split",
+    "children": [
+      {
+        "id": "86a793680820e033",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a8a69929a1a2f408",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a2f9481799201449",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#games",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fe106b021f0e75ba",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6f5e838598903b48",
+    "type": "split",
+    "children": [
+      {
+        "id": "193013b92db96b62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "27ae5dfc17cf9eee",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
+            }
+          },
+          {
+            "id": "24063d53e3ccae64",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from README"
+            }
+          },
+          {
+            "id": "b3da7fb1a9b6fbbd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9835b13b6fb178a1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of README"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "c2dacfc4f0e470f1",
+  "lastOpenFiles": [
+    "Screenshot_1.jpg",
+    "Screenshot_2.jpg",
+    "README.md",
+    "Templates/People Template.md",
+    "Templates/Trip Template.md",
+    "Templates/Actor Template.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "BUILD_OPTIMIZATION.md",
+    "Daily/2025-02-12.md",
+    "Categories/Board games.md",
+    "Categories/Albums.md",
+    "VERSION_MANAGEMENT.md",
+    "Templates/Board Game Template.md",
+    "Blockchain Technology.md",
+    "Templates/Book Template.md",
+    "Templates/City Template.md",
+    "Daily/2025-02-13.md",
+    "Categories/Trips.md",
+    "Templates/Show Template.md",
+    "Categories/Shows.md",
+    "Categories/Books.md",
+    "Daily",
+    "Categories/Recipes.md",
+    "Categories/Projects.md",
+    "Categories/Products.md",
+    "Categories/Posts.md",
+    "Categories/Podcasts.md",
+    "Categories",
+    "Templates/Bases/Trips.base",
+    "Templates/Bases/Templates.base",
+    "Templates/Bases/Shows.base",
+    "Templates/Bases/Recipes.base",
+    "Templates/Bases/Ratings.base",
+    "Templates/Bases/Projects.base",
+    "Templates/Bases/Products.base",
+    "Templates/Bases/Posts.base",
+    "video-thumbnail.png",
+    "images/chat-with-link.gif"
+  ]
+}

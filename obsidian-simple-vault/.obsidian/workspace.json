@@ -1,0 +1,172 @@
+{
+  "main": {
+    "id": "6ce6c1f9770588f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "11063bad432364b0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f69934806e04e210",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ec57f9b7be5cf7f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "40ad60ca9386f5af",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24a3ecb018538d22",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8ad8b8bf7d3565da",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2f0d1213be9bd0df",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 220.5
+  },
+  "right": {
+    "id": "8e5554795421f525",
+    "type": "split",
+    "children": [
+      {
+        "id": "84f3e2a63518188d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d7038c6db055d10a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "fc9992e95c55db7b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false,
+      "zk-prefixer:Create new unique note": false,
+      "random-note:Open random note": false,
+      "workspaces:Manage workspace layouts": false,
+      "obsidian-textgenerator-plugin:Generate Text!": false,
+      "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
+    }
+  },
+  "active": "f69934806e04e210",
+  "lastOpenFiles": [
+    "Readme.md",
+    "Categories/Trips.md",
+    "Attachments/out-of-control.jpg",
+    "Categories/Shows.md",
+    "Categories/Products.md",
+    "Categories/Posts.md",
+    "Categories/Podcasts.md",
+    "Categories/Places.md",
+    "Categories/People.md",
+    "Categories/Meetings.md",
+    "Categories/Journal.md",
+    "Categories/Games.md",
+    "Categories/Events.md",
+    "Categories/Companies.md",
+    "Categories/Clippings.md",
+    "Categories/Books.md",
+    "Categories/Board games.md",
+    "Categories/Albums.md",
+    "Clippings/In good hands.md",
+    "Clippings/Buy wisely.md",
+    "Clippings/68 Bits of Unsolicited Advice.md",
+    "Daily/2025-02-13.md",
+    "Daily/2025-02-12.md",
+    "Notes/Evergreen notes turn ideas into objects that you can manipulate.md",
+    "Notes/2023-09-12 Meeting with Steph.md",
+    "Notes/2023 Japan Trip.md",
+    "References/Brown butter nectarine tart.md"
+  ]
+}
